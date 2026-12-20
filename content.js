@@ -7,7 +7,7 @@ function paragraphs(...blocks){return blocks.map(keep).join('\n\n')}
 window.sections = [
   {title:'About', dek:keep('A student engineering lab.'), rows:[
     {name:'Mission', text:paragraphs(
-      'Physical AI at Berkeley is a student-run organization at UC Berkeley for applied physical AI and robotics. The first cycle is Spring 2027.',
+      'PAIB is a student-run organization at UC Berkeley for applied physical AI and robotics. The first cycle is Spring 2027.',
       'Members work on real hardware and write down what the system actually did. The internal standard is a careful lab: reproducible stacks, honest negative results, and demos that survive a second run.'
     )},
     {name:'Lines of work', text:paragraphs(
@@ -17,8 +17,8 @@ window.sections = [
       '**Joining.** Selective tracks for students, and a path for companies that want a team, hardware for a named build, or recruiting access.'
     )},
     {name:'Who it is for', text:paragraphs(
-      'Undergraduate and graduate students in EECS, Mechanical Engineering, and Computer Science who have built systems, not only finished the course. Researchers near BAIR who want applied work on hardware. Founders and research leads in San Francisco and the Bay Area who need a Berkeley team for a scoped hardware problem.',
-      'Proximity is not affiliation. This is a student organization. It is not a BAIR lab, and it does not speak for the university.'
+      'UC Berkeley students across any major who care deeply about physical AI and want to build on real hardware, not just talk about it. Whether you already ship systems or you\'re hungry to learn fast by getting your hands dirty on hard problems, this is the room for you.',
+      'It\'s also for researchers, founders, and robotics teams across the Bay Area who want to work with ambitious Berkeley builders.'
     )}
   ]},
   {title:'Research', dek:keep('Where simulation fails.'), rows:[
@@ -81,11 +81,8 @@ window.sections = [
     )}
   ]},
   {title:'Team', dek:keep('Names follow the work.'), rows:[
-    {name:'Founder', text:paragraphs(
-      'Amr Almajnouni is founding the organization for a Spring 2027 launch at UC Berkeley.'
-    )},
     {name:'Founding roster', soon:true, text:paragraphs(
-      'Roles are listed when the founding group is set. A name is published with the work that person owns.',
+      'PAIB is preparing a Spring 2027 launch at UC Berkeley. Roles are listed when the founding group is set. A name is published with the work that person owns.',
       'The roster is not up yet.'
     )},
     {name:'Members', soon:true, text:paragraphs(
