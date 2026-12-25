@@ -8,4 +8,4 @@ Static site: plain HTML, CSS, and JS. No build step. Deployed on Vercel; every p
 - `content.js`: section content
 - `style.css`, `app.js`, `motion.js`: styles and interactions
 - `mark.svg`: logo
-- `geist.woff2`, `geist-license.txt`: Geist font and its license
+- `fonts/`: self-hosted Newsreader for the wordmark and headings, IBM Plex Sans for text and controls, and their SIL Open Font Licenses
